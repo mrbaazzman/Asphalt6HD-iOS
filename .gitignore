@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------------------
+# Game data and binaries - never commit these.
+# The toolchain needs them locally, but they are the publisher's property.
+# ---------------------------------------------------------------------------
+*.ipa
+*.app/
+*.dylib
+*.macho
+*.bin
+Payload/
+userdata/
+
+# Extracted / analyzed IPA contents and derived translation artifacts
+analysis/
+build/
+out/
+dist/
+
+# ---------------------------------------------------------------------------
+# Build output and binaries
+# ---------------------------------------------------------------------------
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.res
+*.res.o
+*.ico
+*.cfg
+
+# Generated C translation units (regenerated from Ghidra P-code)
+recomp/generated/
+build/link/
+
+# ---------------------------------------------------------------------------
+# Captures, logs and scratch
+# ---------------------------------------------------------------------------
+*.bmp
+*.tga
+*.ppm
+*.png
+*.wav
+*.mp4
+*.log
+*.map
+capture/
+testcap/
+!docs/**/*.svg
+
+# ---------------------------------------------------------------------------
+# Python / editor / OS noise
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.vs/
+.vscode/
+.idea/
+*.user
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local environment / secrets
+.env
